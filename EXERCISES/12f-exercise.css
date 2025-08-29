@@ -1,0 +1,39 @@
+.container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 50px;
+  justify-content: space-between;
+  margin: 10px;
+}
+.text{
+  width: 60px;
+}
+.search{
+  flex: 1;
+}
+.button{
+  width: 80px;
+}
+.overall{
+  background-color: rgb(104, 69, 137);
+  height: 55px;
+}
+.para-text{
+  color: white;
+  font-weight: bold;
+}
+.input-name{
+  border: none;
+  width: 400px;
+  border-radius: 20px;
+  height: 20px;
+  padding: 4px;
+}
+.button{
+  background-color:  rgb(104, 69, 137);
+  color: white;
+  border-style: solid;
+  border-color: white;
+  height: 29px;
+}

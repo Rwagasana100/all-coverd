@@ -1,0 +1,41 @@
+body{
+margin: 0;
+background-color: white;
+padding-top: 70px;
+padding-left: 73px;
+}
+p{
+  margin-top: 0;
+  font-family: arial;
+}
+.container-div{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 18px;
+}
+.channel-pro{
+  max-width: 100%;
+  height: auto;
+}
+.channel-details{
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  column-gap: 6px;
+  margin-top: 12px;
+}
+.profile{
+  border-radius: 50%;
+  max-width: 82%;
+  height: auto;
+}
+.channel-title{
+  font-weight: bold;
+  line-height: 18px;
+}
+.channel-name{
+  margin-bottom: 4px;
+}
+.channel-name,.channel-time{
+  color: gray;
+}

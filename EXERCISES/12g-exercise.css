@@ -1,0 +1,41 @@
+.container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 400px;
+  margin-left: 2px;
+}
+.para1{
+  margin-bottom: 3px;
+  font-weight: bold;
+}
+.para2{
+  margin-top: 0;
+  margin-bottom: 3px;
+  color: gray;
+}
+.para3{
+  margin-top: 0;
+  color: gray;
+}
+.button-container{
+  width: 168px;
+  margin-left: 220px;
+}
+.para-container{
+  margin-left: 12px;
+}
+.image{
+  width: 57px;
+  border-radius: 50%;
+}
+.button{
+  background-color: #0a83e0;
+  border-radius: 8px;
+  height: 43px;
+  width: 82px;
+  border: none;
+  color: white;
+  font-size: 22px;
+  padding: 10px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>GRID</title>
+  <style>
+    .grouping{
+      display: grid;
+      margin-bottom: 30px;
+      grid-template-columns: 100px 100px;
+    }
+    .groupings{
+      display: grid;
+      margin-bottom: 30px;
+      grid-template-columns: 100px 100px 200px;
+    }
+    .third{
+      display: grid;
+      grid-template-columns: 100px 1fr 1fr;
+    }
+  </style>
+</head>
+<body>
+<div class="grouping">
+  <div>DIV1</div>
+   <div>DIV2</div>
+   <div>hair</div>
+   <div>paper</div>
+</div>  
+<div class="groupings">
+  <div>DIV1</div>
+   <div>DIV2</div>
+   <div>hair</div>
+   <div>paper
+   </div>
+   <div>pen</div>
+   <div>pencil</div>
+</div>  
+<div class="third">
+  <div>DIV1</div>
+   <div>DIV2</div>
+ <div>DIV2</div>
+</div>  
+</body>
+</html>

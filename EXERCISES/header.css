@@ -1,0 +1,94 @@
+.header{
+  height: 55px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(228,228,228);
+}
+.left-section{
+  width: 170px;
+  margin-right: 70px;
+  display: flex;
+  align-items: center;
+}
+.hamberg{
+  height: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.you-logo{
+  height: 20px;
+}
+.middle-section{
+  flex: 1;
+  margin-right: 30px;
+  max-width: 700px;
+  display: flex;
+  align-items: center;
+}
+.search-button{
+  height: 41px;
+  width: 60px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(251, 250, 250);
+  margin-left: -1px;
+  margin-right: 10px;
+}
+.sound-button{
+  height: 40px;
+  width: 40px;
+  border-radius: 20px;
+  border: none;
+  background-color:  rgb(240, 234, 234);
+}
+.search-bar{
+  flex: 1;
+  height: 37px;
+  padding-left: 11px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(192,192,192);
+  border-radius: 3px;
+  width: 0;
+}
+.search-bar::placeholder{
+  font-family: arial;
+  font-size: 18px;
+}
+.search-image{
+  height: 25px;
+  margin-top: 4px;
+}
+.sound-image{
+  height: 24px;
+  margin-top: 3px;
+}
+.right-section{
+  width: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 22px;
+  flex-shrink: 0;
+}
+.upload-image{
+  height: 24px;
+}
+.settings-image{
+  height: 24px;
+}
+.notification-image{
+  height: 24px;
+}
+.profile-image{
+  height: 32px;
+  border-radius: 16px;
+}

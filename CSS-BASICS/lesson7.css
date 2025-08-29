@@ -1,0 +1,10 @@
+.thumbnail{
+  height: 267px;
+  width: 300px;
+  object-fit: cover;
+
+  border-radius: 50%;
+}
+.search-bar{
+  font-size: 28px;
+}

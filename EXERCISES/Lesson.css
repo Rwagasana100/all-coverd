@@ -1,0 +1,46 @@
+p{
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: arial;
+}
+.channel1{
+  display: inline-block;
+  width: 298px;
+  margin-right: 5px;
+  margin-bottom: 30px;
+
+}
+.channel-picture{
+  width: 290px;
+}
+.channel-prof{
+  display: inline-block;
+  width: 40px;
+  vertical-align: top;
+}
+.profile-picture{
+  border-radius: 50%;
+  width: 44px;
+}
+.channel-content{
+  display: inline-block;
+  width: 230px;
+  vertical-align: top;
+}
+.channel-title{
+  font-weight: bold;
+  font-family: arial;
+  font-size: 14px;
+  line-height: 20px;
+  width: 240px;
+}
+.author{
+  margin-top: 10px;
+  margin-bottom: 6px;
+  color: gray;
+  font-size: 14px;
+}
+.views{
+  color: gray;
+  font-size: 14px;
+}
